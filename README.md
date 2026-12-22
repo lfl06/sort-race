@@ -2,6 +2,8 @@
 
 Five sorting algorithms race on the same array: Bubble, Insertion, Merge, Quick and Heap Sort.
 
+**[Play it in your browser](https://lfl06.github.io/sort-race/)**
+
 ![A bored retro computer times microchips racing on a track](referee.jpg)
 
 ## How it works
