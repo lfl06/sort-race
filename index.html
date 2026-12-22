@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sort Race</title>
+  <meta name="description" content="Five sorting algorithms race on the same array. Pick a winner and watch.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Sort Race</h1>
+        <p>Five sorting algorithms, one array. Each gets the same number of operations per second, so the one that wastes the fewest wins. Pick a lane, then start the race.</p>
+      </div>
+      <img src="referee.jpg" alt="A bored retro computer holds a stopwatch while microchips race on a track" width="900" height="600">
+    </header>
+
+    <form id="controls">
+      <button type="submit" id="start">Start race</button>
+      <button type="button" id="skip" disabled>Skip to result</button>
+      <button type="button" id="fresh">New array</button>
+      <label>Order
+        <select id="order">
+          <option value="shuffled">Shuffled</option>
+          <option value="reversed">Reversed</option>
+          <option value="nearly">Nearly sorted</option>
+          <option value="few">Few unique values</option>
+        </select>
+      </label>
+      <label>Values <output id="size-out">60</output>
+        <input type="range" id="size" min="10" max="120" step="10" value="60">
+      </label>
+      <label>Speed <output id="speed-out"></output>
+        <input type="range" id="speed" min="0" max="6" step="1" value="3">
+      </label>
+    </form>
+
+    <p id="result" role="status">Who wins? Pick a lane.</p>
+    <ol id="lanes"></ol>
+
+    <footer>
+      <p>One operation is one comparison or one write to the array. A swap is two writes. Merge Sort also copies values into helper arrays; those copies are not counted.</p>
+    </footer>
+  </main>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
